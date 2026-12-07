@@ -23,118 +23,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:der-ia-20261130-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261130T200000
-DTEND;TZID=Europe/Paris:20261130T221500
-SUMMARY:Ciné du soir — Ciné Quai
-LOCATION:Ciné Quai\, 36 Rue Lamartine\, 52100 Saint-Dizier
-DESCRIPTION:Budget : ~7-11€\nMultiplexe du centre — consulter la séance du jour (avant-premières et séances spéciales régulières).\nhttps://www.google.com/maps/search/?api=1&query=Cine+Quai+Saint-Dizier
-URL:https://www.google.com/maps/search/?api=1&query=Cine+Quai+Saint-Dizier
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261201-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261201T180000
-DTEND;TZID=Europe/Paris:20261201T220000
-SUMMARY:Soirée arcade & bar — Arcadia
-LOCATION:Arcadia\, 34 Rue Gambetta\, 52100 Saint-Dizier
-DESCRIPTION:Budget : ~10€ illimité + conso\nBar-arcade rétro (4\,8/5)\, bornes classiques en illimité\, ambiance conviviale — LE spot geek de Saint-Dizier.\nhttps://www.google.com/maps/search/?api=1&query=Arcadia+Saint-Dizier
-URL:https://www.google.com/maps/search/?api=1&query=Arcadia+Saint-Dizier
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261202-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261202T173000
-DTEND;TZID=Europe/Paris:20261202T200000
-SUMMARY:Apéro lounge — Le Diable Rouge
-LOCATION:Le Diable Rouge\, 7 Rue Catel\, 52100 Saint-Dizier
-DESCRIPTION:Budget : ~10-25€\nLounge bar 4\,6/5\, belles planches et carte des vins\, déco aviation militaire. Ven/sam jusqu'à minuit.\nhttps://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
-URL:https://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261203-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261203T200000
-DTEND;TZID=Europe/Paris:20261203T233000
-SUMMARY:Soirée au Casino JOA du Lac du Der (À CONFIRMER)
-LOCATION:Casino JOA du Lac du Der\, Station Nautique\, 51290 Giffaumont-Champaubert (~20 min)
-DESCRIPTION:Budget : Entrée gratuite — se fixer une limite (≤50€ !)\nBar des Sports\, restaurant\, karaokés et soirées à thème régulières (voir programme du mois).\nhttps://www.joa.fr/casinos/lac-du-der
-URL:https://www.joa.fr/casinos/lac-du-der
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261204-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261204T180000
-DTEND;TZID=Europe/Paris:20261204T220000
-SUMMARY:Soirée du vendredi — Bar de l'Agriculture
-LOCATION:Bar de l'Agriculture\, 3 Place de la Liberté\, 52100 Saint-Dizier
-DESCRIPTION:Budget : ~5-15€\nInstitution bragarde : « great atmosphere every Friday night »\, prix doux.\nhttps://www.google.com/maps/search/?api=1&query=Bar+de+l+Agriculture+Saint-Dizier
-URL:https://www.google.com/maps/search/?api=1&query=Bar+de+l+Agriculture+Saint-Dizier
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261205-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261205T100000
-DTEND;TZID=Europe/Paris:20261205T180000
-SUMMARY:Plage & baignade — Giffaumont\, Lac du Der
-LOCATION:Plage de Giffaumont\, 51290 Giffaumont-Champaubert (~20 min)
-DESCRIPTION:Budget : GRATUIT\nPlage surveillée en été sur le plus grand lac artificiel de France — baignade\, volley\, paddle à louer.\nhttps://www.lacduder.com/
-URL:https://www.lacduder.com/
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261206-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261206T200000
-DTEND;TZID=Europe/Paris:20261206T220000
-SUMMARY:Marché de Noël (À CONFIRMER)
-LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
-DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/manifestations/marche-de-noel/marche-de-noel-1857082_A
-URL:https://www.jds.fr/saint-dizier/manifestations/marche-de-noel/marche-de-noel-1857082_A
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261206-2@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261206T200000
-DTEND;TZID=Europe/Paris:20261206T220000
-SUMMARY:Théâtre: Les crapauds fous (À CONFIRMER)
-LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
-DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/manifestations/theatre-les-crapauds-fous-1851312_A
-URL:https://www.jds.fr/saint-dizier/manifestations/theatre-les-crapauds-fous-1851312_A
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261206-3@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261206T200000
-DTEND;TZID=Europe/Paris:20261206T220000
-SUMMARY:Marché de Noël à Illzach 2026 Le 06/12/2026 Illzach Marché de Noël (À CONFIRMER)
-LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
-DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/mulhouse/manifestations/marche-de-noel/marche-de-noel-illzach-94035_A
-URL:https://www.jds.fr/mulhouse/manifestations/marche-de-noel/marche-de-noel-illzach-94035_A
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261206-4@gengiscard.github.io
-DTSTAMP:20261206T124300Z
-DTSTART;TZID=Europe/Paris:20261206T203000
-DTEND;TZID=Europe/Paris:20261206T220000
-SUMMARY:Golden hour photo au Der — port de Giffaumont
-LOCATION:Port de Giffaumont / digue du Der\, 51290 Giffaumont-Champaubert (~20 min)
-DESCRIPTION:Budget : GRATUIT\nCouchers de soleil spectaculaires sur 4800 ha d'eau — spot réputé des photographes (et des grues en automne).\nhttps://www.lacduder.com/
-URL:https://www.lacduder.com/
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
 UID:der-ia-20261207-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261207T200000
 DTEND;TZID=Europe/Paris:20261207T221500
 SUMMARY:Ciné du soir — Ciné Quai
@@ -145,7 +35,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261208-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T220000
 SUMMARY:Soirée arcade & bar — Arcadia
@@ -155,8 +45,19 @@ URL:https://www.google.com/maps/search/?api=1&query=Arcadia+Saint-Dizier
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
+UID:der-ia-20261208-2@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261208T200000
+DTEND;TZID=Europe/Paris:20261208T220000
+SUMMARY:Allumette / Le Nuage bleu – Ciné-concert (À CONFIRMER)
+LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
+DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/manifestations/allumette-le-nuage-bleu-cine-concert-1870963_A
+URL:https://www.jds.fr/saint-dizier/manifestations/allumette-le-nuage-bleu-cine-concert-1870963_A
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
 UID:der-ia-20261209-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261209T173000
 DTEND;TZID=Europe/Paris:20261209T200000
 SUMMARY:Apéro lounge — Le Diable Rouge
@@ -166,8 +67,30 @@ URL:https://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
+UID:der-ia-20261209-2@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261209T200000
+DTEND;TZID=Europe/Paris:20261209T220000
+SUMMARY:Répétition publique par le conservatoire Jean Wiener (À CONFIRMER)
+LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
+DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/manifestations/repetition-publique-par-le-conservatoire-jean-wiener-1870954_A
+URL:https://www.jds.fr/saint-dizier/manifestations/repetition-publique-par-le-conservatoire-jean-wiener-1870954_A
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261209-3@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261209T200000
+DTEND;TZID=Europe/Paris:20261209T220000
+SUMMARY:Médiathèque Romain Rolland - Saint-Dizier (À CONFIRMER)
+LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
+DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/bibliotheque-et-mediatheque/mediatheque-romain-rolland-33728_L
+URL:https://www.jds.fr/saint-dizier/bibliotheque-et-mediatheque/mediatheque-romain-rolland-33728_L
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
 UID:der-ia-20261210-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261210T200000
 DTEND;TZID=Europe/Paris:20261210T233000
 SUMMARY:Soirée au Casino JOA du Lac du Der (À CONFIRMER)
@@ -178,7 +101,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261211-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Marché de Noël à Louvemont : une première édition à la Salle des fêtes (À CONFIRMER)
@@ -189,7 +112,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261211-2@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261211T200000
+DTEND;TZID=Europe/Paris:20261211T220000
+SUMMARY:Killer Joe Le 11/12/2026 Les Fuseaux - Saint-Dizier Théâtre (À CONFIRMER)
+LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
+DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/spectacles/theatre/killer-joe-1850586_A
+URL:https://www.jds.fr/saint-dizier/spectacles/theatre/killer-joe-1850586_A
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261211-3@gengiscard.github.io
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Killer Joe (À CONFIRMER)
@@ -199,8 +133,8 @@ URL:https://52.agendaculturel.fr/theatre/saint-dizier/killer-joe.html
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-3@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+UID:der-ia-20261211-4@gengiscard.github.io
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Voir les 33 spectacles et concerts arrow_downward (À CONFIRMER)
@@ -210,8 +144,8 @@ URL:https://52.agendaculturel.fr#programmation
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-4@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+UID:der-ia-20261211-5@gengiscard.github.io
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:En savoir plus sur le lieu (À CONFIRMER)
@@ -221,8 +155,8 @@ URL:https://52.agendaculturel.fr#infos
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-5@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+UID:der-ia-20261211-6@gengiscard.github.io
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261211T203000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Les Fuseaux - Saint-Dizier
@@ -232,8 +166,8 @@ URL:https://www.jds.fr/saint-dizier/salle-de-concert-spectacle/les-fuseaux-16866
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-6@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+UID:der-ia-20261211-7@gengiscard.github.io
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261211T203000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Toutes les sorties à venir à Saint-Dizier
@@ -244,7 +178,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261212-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261212T100000
 DTEND;TZID=Europe/Paris:20261212T180000
 SUMMARY:Plage & baignade — Giffaumont\, Lac du Der
@@ -255,7 +189,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261213-1@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261213T200000
 DTEND;TZID=Europe/Paris:20261213T220000
 SUMMARY:Marché de Noël à Eurville-Bienville : artisanat\, gourmandises et ambiance festiv (À CONFIRMER)
@@ -266,9 +200,97 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261213-2@gengiscard.github.io
-DTSTAMP:20261206T124300Z
+DTSTAMP:20261207T142251Z
 DTSTART;TZID=Europe/Paris:20261213T203000
 DTEND;TZID=Europe/Paris:20261213T220000
+SUMMARY:Golden hour photo au Der — port de Giffaumont
+LOCATION:Port de Giffaumont / digue du Der\, 51290 Giffaumont-Champaubert (~20 min)
+DESCRIPTION:Budget : GRATUIT\nCouchers de soleil spectaculaires sur 4800 ha d'eau — spot réputé des photographes (et des grues en automne).\nhttps://www.lacduder.com/
+URL:https://www.lacduder.com/
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261214-1@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261214T200000
+DTEND;TZID=Europe/Paris:20261214T221500
+SUMMARY:Ciné du soir — Ciné Quai
+LOCATION:Ciné Quai\, 36 Rue Lamartine\, 52100 Saint-Dizier
+DESCRIPTION:Budget : ~7-11€\nMultiplexe du centre — consulter la séance du jour (avant-premières et séances spéciales régulières).\nhttps://www.google.com/maps/search/?api=1&query=Cine+Quai+Saint-Dizier
+URL:https://www.google.com/maps/search/?api=1&query=Cine+Quai+Saint-Dizier
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261215-1@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261215T180000
+DTEND;TZID=Europe/Paris:20261215T220000
+SUMMARY:Soirée arcade & bar — Arcadia
+LOCATION:Arcadia\, 34 Rue Gambetta\, 52100 Saint-Dizier
+DESCRIPTION:Budget : ~10€ illimité + conso\nBar-arcade rétro (4\,8/5)\, bornes classiques en illimité\, ambiance conviviale — LE spot geek de Saint-Dizier.\nhttps://www.google.com/maps/search/?api=1&query=Arcadia+Saint-Dizier
+URL:https://www.google.com/maps/search/?api=1&query=Arcadia+Saint-Dizier
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261216-1@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261216T173000
+DTEND;TZID=Europe/Paris:20261216T200000
+SUMMARY:Apéro lounge — Le Diable Rouge
+LOCATION:Le Diable Rouge\, 7 Rue Catel\, 52100 Saint-Dizier
+DESCRIPTION:Budget : ~10-25€\nLounge bar 4\,6/5\, belles planches et carte des vins\, déco aviation militaire. Ven/sam jusqu'à minuit.\nhttps://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
+URL:https://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261217-1@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261217T200000
+DTEND;TZID=Europe/Paris:20261217T233000
+SUMMARY:Soirée au Casino JOA du Lac du Der (À CONFIRMER)
+LOCATION:Casino JOA du Lac du Der\, Station Nautique\, 51290 Giffaumont-Champaubert (~20 min)
+DESCRIPTION:Budget : Entrée gratuite — se fixer une limite (≤50€ !)\nBar des Sports\, restaurant\, karaokés et soirées à thème régulières (voir programme du mois).\nhttps://www.joa.fr/casinos/lac-du-der
+URL:https://www.joa.fr/casinos/lac-du-der
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261218-1@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261218T180000
+DTEND;TZID=Europe/Paris:20261218T220000
+SUMMARY:Soirée du vendredi — Bar de l'Agriculture
+LOCATION:Bar de l'Agriculture\, 3 Place de la Liberté\, 52100 Saint-Dizier
+DESCRIPTION:Budget : ~5-15€\nInstitution bragarde : « great atmosphere every Friday night »\, prix doux.\nhttps://www.google.com/maps/search/?api=1&query=Bar+de+l+Agriculture+Saint-Dizier
+URL:https://www.google.com/maps/search/?api=1&query=Bar+de+l+Agriculture+Saint-Dizier
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261219-1@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261219T100000
+DTEND;TZID=Europe/Paris:20261219T180000
+SUMMARY:Plage & baignade — Giffaumont\, Lac du Der
+LOCATION:Plage de Giffaumont\, 51290 Giffaumont-Champaubert (~20 min)
+DESCRIPTION:Budget : GRATUIT\nPlage surveillée en été sur le plus grand lac artificiel de France — baignade\, volley\, paddle à louer.\nhttps://www.lacduder.com/
+URL:https://www.lacduder.com/
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261219-2@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261219T200000
+DTEND;TZID=Europe/Paris:20261219T220000
+SUMMARY:L'Après-midi d'un Foehn de Phia Ménard\, un spectacle visuel en famille aux Fusea (À CONFIRMER)
+LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
+DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/sorties-famille/l-apres-midi-d-un-foehn-de-phia-menard-un-spectacle-visuel-en-famille-aux-fuseaux-1809945_A
+URL:https://www.jds.fr/saint-dizier/sorties-famille/l-apres-midi-d-un-foehn-de-phia-menard-un-spectacle-visuel-en-famille-aux-fuseaux-1809945_A
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261220-1@gengiscard.github.io
+DTSTAMP:20261207T142251Z
+DTSTART;TZID=Europe/Paris:20261220T203000
+DTEND;TZID=Europe/Paris:20261220T220000
 SUMMARY:Golden hour photo au Der — port de Giffaumont
 LOCATION:Port de Giffaumont / digue du Der\, 51290 Giffaumont-Champaubert (~20 min)
 DESCRIPTION:Budget : GRATUIT\nCouchers de soleil spectaculaires sur 4800 ha d'eau — spot réputé des photographes (et des grues en automne).\nhttps://www.lacduder.com/
