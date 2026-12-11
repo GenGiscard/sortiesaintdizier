@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:der-ia-20261207-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261207T200000
 DTEND;TZID=Europe/Paris:20261207T221500
 SUMMARY:Ciné du soir — Ciné Quai
@@ -35,7 +35,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261208-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261208T180000
 DTEND;TZID=Europe/Paris:20261208T220000
 SUMMARY:Soirée arcade & bar — Arcadia
@@ -46,7 +46,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261209-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261209T173000
 DTEND;TZID=Europe/Paris:20261209T200000
 SUMMARY:Apéro lounge — Le Diable Rouge
@@ -57,40 +57,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261210-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
-DTSTART;TZID=Europe/Paris:20261210T200000
-DTEND;TZID=Europe/Paris:20261210T220000
-SUMMARY:Les Conférences du jeudi (À CONFIRMER)
-LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
-DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/manifestations/les-conferences-du-jeudi-1788402_A
-URL:https://www.jds.fr/saint-dizier/manifestations/les-conferences-du-jeudi-1788402_A
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261210-2@gengiscard.github.io
-DTSTAMP:20261210T190010Z
-DTSTART;TZID=Europe/Paris:20261210T200000
-DTEND;TZID=Europe/Paris:20261210T220000
-SUMMARY:Spectacle Christopher MUEL chante « Rendez-vous avec les légendes » (À CONFIRMER)
-LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
-DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/spectacles/spectacle-christopher-muel-chante-rendez-vous-avec-les-legendes-1870959_A
-URL:https://www.jds.fr/saint-dizier/spectacles/spectacle-christopher-muel-chante-rendez-vous-avec-les-legendes-1870959_A
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261210-3@gengiscard.github.io
-DTSTAMP:20261210T190010Z
-DTSTART;TZID=Europe/Paris:20261210T200000
-DTEND;TZID=Europe/Paris:20261210T220000
-SUMMARY:Spectacle rouge écharpe : un conte d’hiver (À CONFIRMER)
-LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
-DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/spectacles/spectacle-rouge-echarpe-un-conte-d-hiver-1870961_A
-URL:https://www.jds.fr/saint-dizier/spectacles/spectacle-rouge-echarpe-un-conte-d-hiver-1870961_A
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261210-4@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261210T200000
 DTEND;TZID=Europe/Paris:20261210T233000
 SUMMARY:Soirée au Casino JOA du Lac du Der (À CONFIRMER)
@@ -101,7 +68,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261211-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
+DTSTART;TZID=Europe/Paris:20261211T183000
+DTEND;TZID=Europe/Paris:20261211T220000
+SUMMARY:Soirée Jeux de Société
+LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
+DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/manifestations/soiree-jeux-de-societe-1876948_A
+URL:https://www.jds.fr/saint-dizier/manifestations/soiree-jeux-de-societe-1876948_A
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261211-2@gengiscard.github.io
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Marché de Noël à Louvemont : une première édition à la Salle des fêtes (À CONFIRMER)
@@ -111,8 +89,8 @@ URL:https://www.jds.fr/saint-dizier/manifestations/marche-de-noel/marche-de-noel
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-2@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+UID:der-ia-20261211-3@gengiscard.github.io
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Killer Joe Le 11/12/2026 Les Fuseaux - Saint-Dizier Théâtre (À CONFIRMER)
@@ -122,8 +100,8 @@ URL:https://www.jds.fr/saint-dizier/spectacles/theatre/killer-joe-1850586_A
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-3@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+UID:der-ia-20261211-4@gengiscard.github.io
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Killer Joe (À CONFIRMER)
@@ -133,8 +111,8 @@ URL:https://52.agendaculturel.fr/theatre/saint-dizier/killer-joe.html
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-4@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+UID:der-ia-20261211-5@gengiscard.github.io
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Voir les 34 spectacles et concerts arrow_downward (À CONFIRMER)
@@ -144,8 +122,8 @@ URL:https://52.agendaculturel.fr#programmation
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-5@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+UID:der-ia-20261211-6@gengiscard.github.io
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261211T200000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:En savoir plus sur le lieu (À CONFIRMER)
@@ -155,8 +133,8 @@ URL:https://52.agendaculturel.fr#infos
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-6@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+UID:der-ia-20261211-7@gengiscard.github.io
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261211T203000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Les Fuseaux - Saint-Dizier
@@ -166,8 +144,8 @@ URL:https://www.jds.fr/saint-dizier/salle-de-concert-spectacle/les-fuseaux-16866
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261211-7@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+UID:der-ia-20261211-8@gengiscard.github.io
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261211T203000
 DTEND;TZID=Europe/Paris:20261211T220000
 SUMMARY:Toutes les sorties à venir à Saint-Dizier
@@ -178,7 +156,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261212-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261212T100000
 DTEND;TZID=Europe/Paris:20261212T180000
 SUMMARY:Plage & baignade — Giffaumont\, Lac du Der
@@ -188,8 +166,19 @@ URL:https://www.lacduder.com/
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
+UID:der-ia-20261212-2@gengiscard.github.io
+DTSTAMP:20261211T201512Z
+DTSTART;TZID=Europe/Paris:20261212T200000
+DTEND;TZID=Europe/Paris:20261212T220000
+SUMMARY:Atelier créatif pour les vacances de Noël (À CONFIRMER)
+LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
+DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/activite-experience/ateliers/atelier-creatif-pour-les-vacances-de-noel-1870958_A
+URL:https://www.jds.fr/saint-dizier/activite-experience/ateliers/atelier-creatif-pour-les-vacances-de-noel-1870958_A
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
 UID:der-ia-20261213-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261213T200000
 DTEND;TZID=Europe/Paris:20261213T220000
 SUMMARY:Marché de Noël à Eurville-Bienville : artisanat\, gourmandises et ambiance festiv (À CONFIRMER)
@@ -200,7 +189,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261213-2@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261213T203000
 DTEND;TZID=Europe/Paris:20261213T220000
 SUMMARY:Golden hour photo au Der — port de Giffaumont
@@ -211,7 +200,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261214-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261214T200000
 DTEND;TZID=Europe/Paris:20261214T221500
 SUMMARY:Ciné du soir — Ciné Quai
@@ -222,7 +211,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261215-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261215T180000
 DTEND;TZID=Europe/Paris:20261215T220000
 SUMMARY:Soirée arcade & bar — Arcadia
@@ -233,7 +222,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261216-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261216T173000
 DTEND;TZID=Europe/Paris:20261216T200000
 SUMMARY:Apéro lounge — Le Diable Rouge
@@ -244,7 +233,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261217-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261217T200000
 DTEND;TZID=Europe/Paris:20261217T233000
 SUMMARY:Soirée au Casino JOA du Lac du Der (À CONFIRMER)
@@ -255,7 +244,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261218-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261218T180000
 DTEND;TZID=Europe/Paris:20261218T220000
 SUMMARY:Soirée du vendredi — Bar de l'Agriculture
@@ -266,7 +255,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261219-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261219T100000
 DTEND;TZID=Europe/Paris:20261219T180000
 SUMMARY:Plage & baignade — Giffaumont\, Lac du Der
@@ -277,7 +266,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261219-2@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261219T200000
 DTEND;TZID=Europe/Paris:20261219T220000
 SUMMARY:L'Après-midi d'un Foehn de Phia Ménard\, un spectacle visuel en famille aux Fusea (À CONFIRMER)
@@ -288,7 +277,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261220-1@gengiscard.github.io
-DTSTAMP:20261210T190010Z
+DTSTAMP:20261211T201512Z
 DTSTART;TZID=Europe/Paris:20261220T203000
 DTEND;TZID=Europe/Paris:20261220T220000
 SUMMARY:Golden hour photo au Der — port de Giffaumont
