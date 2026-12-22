@@ -24,18 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:der-ia-20261221-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
-DTSTART;TZID=Europe/Paris:20261221T200000
-DTEND;TZID=Europe/Paris:20261221T220000
-SUMMARY:Visite guidée à la ferme (À CONFIRMER)
-LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
-DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/activite-experience/visites/visite-guidee-a-la-ferme-1889121_A
-URL:https://www.jds.fr/saint-dizier/activite-experience/visites/visite-guidee-a-la-ferme-1889121_A
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
-UID:der-ia-20261221-2@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261221T200000
 DTEND;TZID=Europe/Paris:20261221T221500
 SUMMARY:Ciné du soir — Ciné Quai
@@ -45,8 +34,19 @@ URL:https://www.google.com/maps/search/?api=1&query=Cine+Quai+Saint-Dizier
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
+UID:der-ia-20261221-2@gengiscard.github.io
+DTSTAMP:20261222T105318Z
+DTSTART;TZID=Europe/Paris:20261221T203000
+DTEND;TZID=Europe/Paris:20261221T220000
+SUMMARY:Golden hour photo au Der — port de Giffaumont
+LOCATION:Port de Giffaumont / digue du Der\, 51290 Giffaumont-Champaubert (~20 min)
+DESCRIPTION:Budget : GRATUIT\nCouchers de soleil spectaculaires sur 4800 ha d'eau — spot réputé des photographes (et des grues en automne).\nhttps://www.lacduder.com/
+URL:https://www.lacduder.com/
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
 UID:der-ia-20261222-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261222T180000
 DTEND;TZID=Europe/Paris:20261222T220000
 SUMMARY:Soirée arcade & bar — Arcadia
@@ -57,7 +57,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261222-2@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261222T200000
 DTEND;TZID=Europe/Paris:20261222T220000
 SUMMARY:Aller au contenu (À CONFIRMER)
@@ -68,18 +68,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261223-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
-DTSTART;TZID=Europe/Paris:20261223T173000
-DTEND;TZID=Europe/Paris:20261223T200000
-SUMMARY:Apéro lounge — Le Diable Rouge
-LOCATION:Le Diable Rouge\, 7 Rue Catel\, 52100 Saint-Dizier
-DESCRIPTION:Budget : ~10-25€\nLounge bar 4\,6/5\, belles planches et carte des vins\, déco aviation militaire. Ven/sam jusqu'à minuit.\nhttps://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
-URL:https://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
+DTSTAMP:20261222T105318Z
+DTSTART;TZID=Europe/Paris:20261223T200000
+DTEND;TZID=Europe/Paris:20261223T220000
+SUMMARY:Visite guidée à la ferme (À CONFIRMER)
+LOCATION:Voir fiche (Saint-Dizier / Lac du Der)
+DESCRIPTION:Budget : voir fiche\nÉvénement daté repéré sur www.jds.fr — recouper l'horaire sur la fiche.\nhttps://www.jds.fr/saint-dizier/activite-experience/visites/visite-guidee-a-la-ferme-1889121_A
+URL:https://www.jds.fr/saint-dizier/activite-experience/visites/visite-guidee-a-la-ferme-1889121_A
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261223-2@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261223T200000
 DTEND;TZID=Europe/Paris:20261223T220000
 SUMMARY:La Constellation en Pixel (À CONFIRMER)
@@ -90,7 +90,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261223-3@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261223T200000
 DTEND;TZID=Europe/Paris:20261223T220000
 SUMMARY:Médiathèque Romain Rolland - Saint-Dizier (À CONFIRMER)
@@ -101,7 +101,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261223-4@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261223T200000
 DTEND;TZID=Europe/Paris:20261223T220000
 SUMMARY:Visite guidée : Ripailles au Musée ! (À CONFIRMER)
@@ -112,7 +112,18 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261224-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
+DTSTART;TZID=Europe/Paris:20261224T173000
+DTEND;TZID=Europe/Paris:20261224T200000
+SUMMARY:Apéro lounge — Le Diable Rouge
+LOCATION:Le Diable Rouge\, 7 Rue Catel\, 52100 Saint-Dizier
+DESCRIPTION:Budget : ~10-25€\nLounge bar 4\,6/5\, belles planches et carte des vins\, déco aviation militaire. Ven/sam jusqu'à minuit.\nhttps://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
+URL:https://www.google.com/maps/search/?api=1&query=Le+Diable+Rouge+Saint-Dizier
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261224-2@gengiscard.github.io
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261224T190000
 DTEND;TZID=Europe/Paris:20261224T220000
 SUMMARY:Réveillon de Noël au comptoir JOA Casino Lac du Der
@@ -122,8 +133,8 @@ URL:https://www.jds.fr/saint-dizier/foires-et-salons/marches/reveillon-de-noel-a
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261224-2@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+UID:der-ia-20261224-3@gengiscard.github.io
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261224T190000
 DTEND;TZID=Europe/Paris:20261224T220000
 SUMMARY:Casino JOA du Lac du Der - Giffaumont-Champaubert
@@ -133,19 +144,8 @@ URL:https://www.jds.fr/saint-dizier/giffaumont-champaubert/casino/casino-joa-du-
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261224-3@gengiscard.github.io
-DTSTAMP:20261221T111806Z
-DTSTART;TZID=Europe/Paris:20261224T200000
-DTEND;TZID=Europe/Paris:20261224T233000
-SUMMARY:Soirée au Casino JOA du Lac du Der (À CONFIRMER)
-LOCATION:Casino JOA du Lac du Der\, Station Nautique\, 51290 Giffaumont-Champaubert (~20 min)
-DESCRIPTION:Budget : Entrée gratuite — se fixer une limite (≤50€ !)\nBar des Sports\, restaurant\, karaokés et soirées à thème régulières (voir programme du mois).\nhttps://www.joa.fr/casinos/lac-du-der
-URL:https://www.joa.fr/casinos/lac-du-der
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
 UID:der-ia-20261225-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261225T180000
 DTEND;TZID=Europe/Paris:20261225T220000
 SUMMARY:Soirée du vendredi — Bar de l'Agriculture
@@ -156,9 +156,20 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261226-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
-DTSTART;TZID=Europe/Paris:20261226T100000
-DTEND;TZID=Europe/Paris:20261226T180000
+DTSTAMP:20261222T105318Z
+DTSTART;TZID=Europe/Paris:20261226T200000
+DTEND;TZID=Europe/Paris:20261226T233000
+SUMMARY:Soirée au Casino JOA du Lac du Der (À CONFIRMER)
+LOCATION:Casino JOA du Lac du Der\, Station Nautique\, 51290 Giffaumont-Champaubert (~20 min)
+DESCRIPTION:Budget : Entrée gratuite — se fixer une limite (≤50€ !)\nBar des Sports\, restaurant\, karaokés et soirées à thème régulières (voir programme du mois).\nhttps://www.joa.fr/casinos/lac-du-der
+URL:https://www.joa.fr/casinos/lac-du-der
+CATEGORIES:IA
+END:VEVENT
+BEGIN:VEVENT
+UID:der-ia-20261227-1@gengiscard.github.io
+DTSTAMP:20261222T105318Z
+DTSTART;TZID=Europe/Paris:20261227T100000
+DTEND;TZID=Europe/Paris:20261227T180000
 SUMMARY:Plage & baignade — Giffaumont\, Lac du Der
 LOCATION:Plage de Giffaumont\, 51290 Giffaumont-Champaubert (~20 min)
 DESCRIPTION:Budget : GRATUIT\nPlage surveillée en été sur le plus grand lac artificiel de France — baignade\, volley\, paddle à louer.\nhttps://www.lacduder.com/
@@ -166,19 +177,8 @@ URL:https://www.lacduder.com/
 CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
-UID:der-ia-20261227-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
-DTSTART;TZID=Europe/Paris:20261227T203000
-DTEND;TZID=Europe/Paris:20261227T220000
-SUMMARY:Golden hour photo au Der — port de Giffaumont
-LOCATION:Port de Giffaumont / digue du Der\, 51290 Giffaumont-Champaubert (~20 min)
-DESCRIPTION:Budget : GRATUIT\nCouchers de soleil spectaculaires sur 4800 ha d'eau — spot réputé des photographes (et des grues en automne).\nhttps://www.lacduder.com/
-URL:https://www.lacduder.com/
-CATEGORIES:IA
-END:VEVENT
-BEGIN:VEVENT
 UID:der-ia-20261228-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261228T200000
 DTEND;TZID=Europe/Paris:20261228T221500
 SUMMARY:Ciné du soir — Ciné Quai
@@ -189,7 +189,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261229-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261229T180000
 DTEND;TZID=Europe/Paris:20261229T220000
 SUMMARY:Soirée arcade & bar — Arcadia
@@ -200,7 +200,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261230-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261230T173000
 DTEND;TZID=Europe/Paris:20261230T200000
 SUMMARY:Apéro lounge — Le Diable Rouge
@@ -211,7 +211,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261231-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261231T200000
 DTEND;TZID=Europe/Paris:20261231T220000
 SUMMARY:Exposition « Home range » [Domaine vital] de Lynn SCHOOLER  du 02 au 31 décembre (À CONFIRMER)
@@ -222,7 +222,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261231-2@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261231T200000
 DTEND;TZID=Europe/Paris:20261231T220000
 SUMMARY:Repas dansant – Réveillon solidaire 2026 (À CONFIRMER)
@@ -233,7 +233,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261231-3@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261231T200000
 DTEND;TZID=Europe/Paris:20261231T220000
 SUMMARY:Réveillon de la Saint-Sylvestre Casino JOA Lac du Der (À CONFIRMER)
@@ -244,7 +244,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20261231-4@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20261231T200000
 DTEND;TZID=Europe/Paris:20261231T233000
 SUMMARY:Soirée au Casino JOA du Lac du Der (À CONFIRMER)
@@ -255,7 +255,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20270101-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20270101T180000
 DTEND;TZID=Europe/Paris:20270101T220000
 SUMMARY:Soirée du vendredi — Bar de l'Agriculture
@@ -266,7 +266,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20270102-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20270102T100000
 DTEND;TZID=Europe/Paris:20270102T180000
 SUMMARY:Plage & baignade — Giffaumont\, Lac du Der
@@ -277,7 +277,7 @@ CATEGORIES:IA
 END:VEVENT
 BEGIN:VEVENT
 UID:der-ia-20270103-1@gengiscard.github.io
-DTSTAMP:20261221T111806Z
+DTSTAMP:20261222T105318Z
 DTSTART;TZID=Europe/Paris:20270103T203000
 DTEND;TZID=Europe/Paris:20270103T220000
 SUMMARY:Golden hour photo au Der — port de Giffaumont
